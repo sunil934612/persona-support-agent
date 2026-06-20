@@ -1,0 +1,7 @@
+Billing disputes are reviewed within 3-5 business days.
+
+Refund requests require:
+- Transaction ID
+- Account email
+
+Duplicate charge investigations take up to 5 business days.
